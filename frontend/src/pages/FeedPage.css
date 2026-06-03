@@ -1,0 +1,58 @@
+/* ─── Feed Page Styles ──────────────────────────────────────────────────────── */
+
+.feed-page {
+  min-height: 100vh;
+  padding-bottom: 80px;
+}
+
+/* ── Header ── */
+.feed-header {
+  margin-bottom: 24px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* ── Loading States ── */
+.feed-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+}
+
+.feed-loading-more {
+  display: flex;
+  justify-content: center;
+  padding: 24px 0;
+}
+
+/* ── Empty State ── */
+.feed-empty {
+  text-align: center;
+  padding: 80px 24px;
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  border: 1px dashed var(--border-color);
+}
+
+/* ── End of Feed ── */
+.feed-end {
+  text-align: center;
+  padding: 24px;
+  color: var(--text-muted);
+}
+
+/* ── FAB Animation ── */
+.feed-fab {
+  animation: scaleIn 0.4s ease forwards;
+  animation-delay: 0.5s;
+  opacity: 0;
+}
+
+@media (max-width: 600px) {
+  .feed-header {
+    padding: 12px 0;
+    margin-bottom: 16px;
+  }
+}

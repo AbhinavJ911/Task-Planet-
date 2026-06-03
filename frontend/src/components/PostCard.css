@@ -1,0 +1,129 @@
+/* ─── PostCard Styles ────────────────────────────────────────────────────────── */
+
+.post-card {
+  margin-bottom: 16px;
+  border-radius: 16px !important;
+  background: var(--bg-card) !important;
+  border: 1px solid var(--border-color) !important;
+  overflow: hidden;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.post-card:hover {
+  border-color: var(--border-hover) !important;
+  box-shadow: 0 4px 20px rgba(108, 99, 255, 0.08);
+}
+
+/* ── Header ── */
+.post-header {
+  padding: 16px 16px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+/* ── Post Image ── */
+.post-image-container {
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  background: var(--bg-input);
+}
+
+.post-image {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.post-image:hover {
+  transform: scale(1.02);
+}
+
+/* ── Stats Row ── */
+.post-stats {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 16px;
+  gap: 8px;
+}
+
+.post-stat-item {
+  font-size: 0.8rem;
+  transition: color 0.2s ease;
+}
+
+.post-stat-item:hover {
+  color: var(--text-primary) !important;
+}
+
+/* ── Action Buttons ── */
+.post-actions {
+  padding: 4px 8px !important;
+}
+
+.post-action-btn {
+  font-weight: 500 !important;
+  border-radius: 8px !important;
+  text-transform: none !important;
+  transition: all 0.2s ease !important;
+}
+
+/* Heart beat animation on like */
+.heart-animate .MuiButton-startIcon {
+  animation: heartBeat 0.6s ease;
+}
+
+/* ── Comments Section ── */
+.post-comments {
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.comment-item {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.comment-bubble {
+  background: rgba(26, 31, 74, 0.6);
+  border-radius: 0 12px 12px 12px;
+  padding: 8px 12px;
+  flex: 1;
+  border: 1px solid rgba(108, 99, 255, 0.06);
+}
+
+/* ── Comment Input ── */
+.comment-input-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(108, 99, 255, 0.06);
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .post-header {
+    padding: 12px 12px 8px;
+  }
+
+  .post-stats {
+    padding: 8px 12px;
+  }
+
+  .post-comments {
+    padding: 10px 12px;
+  }
+
+  .post-image {
+    max-height: 350px;
+  }
+}
